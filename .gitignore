@@ -1,0 +1,7 @@
+.config/
+.kube/
+.ssh/
+.cache/
+*.pem
+*.key
+*token*

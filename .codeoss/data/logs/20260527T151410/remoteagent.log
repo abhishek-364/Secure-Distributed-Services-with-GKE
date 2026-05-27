@@ -1,0 +1,13 @@
+2026-05-27 15:14:10.604 [info] 
+
+
+
+
+2026-05-27 15:14:10.623 [info] Extension host agent started.
+2026-05-27 15:14:10.654 [info] Started initializing default profile extensions in extensions installation folder. file:///home/student_02_e74699ad0f0a/.codeoss/extensions
+2026-05-27 15:14:10.671 [info] Completed initializing default profile extensions in extensions installation folder. file:///home/student_02_e74699ad0f0a/.codeoss/extensions
+2026-05-27 15:14:14.463 [info] [127.0.0.1][e14847e0][ManagementConnection] New connection established.
+2026-05-27 15:14:14.693 [info] [127.0.0.1][31649806][ExtensionHostConnection] New connection established.
+2026-05-27 15:14:17.382 [info] [127.0.0.1][31649806][ExtensionHostConnection] <3574> Launched Extension Host Process.
+2026-05-27 15:14:18.268 [info] [127.0.0.1][31649806][ExtensionHostConnection] <3574> [reconnection-grace-time] Extension host: read VSCODE_RECONNECTION_GRACE_TIME=10800000ms (10800s)
+
